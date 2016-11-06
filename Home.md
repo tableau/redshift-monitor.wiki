@@ -3,7 +3,7 @@
 
 ## Overview
 
-**Name goes here** is simple project which: 
+redshift-monitor is simple project which: 
 
 * Uses an AWS Lambda function to gather key performance metrics from your Redshift cluster on a regular basis
 * Permanently stores these metrics in an RDS PostgreSQL instance
@@ -67,7 +67,7 @@ Use this information to make sure you have proper sort keys and distribution sty
 
 ##About the Sample Data Source
 
-**name goes here** includes a data source which maps directly to the redshift-data database you created on RDS. 
+redshift-monitor includes a data source which maps directly to the redshift-data database you created on RDS. 
 
 Each measure and dimension is self-documenting. Just hover over the measure or dimension to see what it does: 
 
