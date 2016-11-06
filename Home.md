@@ -3,7 +3,7 @@
 
 ## Overview
 
-**Name goes here** is simple project which: 
+redshift-monitor is simple project which: 
 
 * Uses an AWS Lambda function to gather key performance metrics from your Redshift cluster on a regular basis
 * Permanently stores these metrics in an RDS PostgreSQL instance
@@ -17,7 +17,7 @@ You may (and hopefully will) modify the source code of the function and add addi
  
 ## About the sample workbook
 
-**Name goes here** is a sample workbook which demonstrates how you _might_ consume the data you have stored. It is not designed to be all things to all people, however. The visualizations found in the workbook are part of a story, and you may or may not find the story format useful on a day-to-day basis. You should modify and make this sample your own vs. attempting to use as-is.
+[Redshift Monitor.twb](https://github.com/tableau/redshift-monitor/releases) is a sample workbook which demonstrates how you _might_ consume the data you have stored. It is not designed to be all things to all people, however. The visualizations found in the workbook are part of a story, and you may or may not find the story format useful on a day-to-day basis. You should modify and make this sample your own vs. attempting to use as-is.
 
 When exploring the workbook, you will note: 
 
@@ -67,7 +67,7 @@ Use this information to make sure you have proper sort keys and distribution sty
 
 ##About the Sample Data Source
 
-**name goes here** includes a data source which maps directly to the redshift-data database you created on RDS. 
+redshift-monitor includes a data source which maps directly to the redshift-data database you created on RDS. 
 
 Each measure and dimension is self-documenting. Just hover over the measure or dimension to see what it does: 
 

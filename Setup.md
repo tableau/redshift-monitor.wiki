@@ -118,6 +118,10 @@ Some of the queries in “our collection” don’t need and/or shouldn’t be f
 
 **Note:** For reasons unknown, it’s not _completely_ unusual for there to be a connection error against PostgreSQL the first time you test. Wait a minute or so, then just try testing again. Should work unless you're dealing with a "real" problem.
 
+## Where is the sample Tableau workbook? 
+
+[It's here.](https://github.com/tableau/redshift-monitor/wiki)
+
 ## Where are my logs?
 
 Over here: 
